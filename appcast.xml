@@ -4,6 +4,16 @@
         <title>MagicalTouch</title>
         <item>
             <title>1.4.1</title>
+            <pubDate>Fri, 04 Dec 2026 03:48:08 +0700</pubDate>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[Build 105 (1.4.1): Adds a visible Get Pro ($4.99) button on the Gestures tab during trial and free states, and extends the LAUNCH offer ($4.99 vs $10 regular) through Dec 31, 2026. No gesture changes.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/wskncode/magicaltouch-releases/main/updates/MagicalTouch-1.4.1-b105.dmg" length="3430493" type="application/octet-stream" sparkle:edSignature="2tdhV+mYfDXrGJyMGJEvgp08kyKwgggwTqA/6tPYqN7jjGZl0dSLNg71Fq6OsjkMmpOHV/6tJDNHEMNdrXlPBA=="/>
+        </item>
+        <item>
+            <title>1.4.1</title>
             <pubDate>Mon, 30 Nov 2026 21:27:37 +0700</pubDate>
             <sparkle:version>103</sparkle:version>
             <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
