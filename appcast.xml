@@ -4,6 +4,16 @@
         <title>MagicalTouch</title>
         <item>
             <title>1.4.1</title>
+            <pubDate>Fri, 04 Dec 2026 22:52:08 +0700</pubDate>
+            <sparkle:version>106</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[Build 106 (1.4.1): The "Your Pro trial ends in 2 days" and "Your Pro trial has ended" reminders now also reach Mac users who keep Magical Touch running for weeks. The app re-checks after wake or unlock and every 6 hours, and Pro gestures turn off when the 14-day trial ends even if the app was never quit. No change to how any gesture works.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/wskncode/magicaltouch-releases/main/updates/MagicalTouch-1.4.1-b106.dmg" length="3148152" type="application/octet-stream" sparkle:edSignature="epv/zHEbR/i0A20pS6gwKlvoUw5Qu2C/ei9aIgM+FoYrlYdAuhOiGqoaRFAKD93y9WvbtKFHcejO7hFAnYgSBA=="/>
+        </item>
+        <item>
+            <title>1.4.1</title>
             <pubDate>Fri, 04 Dec 2026 03:48:08 +0700</pubDate>
             <sparkle:version>105</sparkle:version>
             <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
