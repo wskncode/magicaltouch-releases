@@ -4,6 +4,16 @@
         <title>MagicalTouch</title>
         <item>
             <title>1.4.2</title>
+            <pubDate>Sun, 06 Dec 2026 21:07:55 +0700</pubDate>
+            <sparkle:version>108</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[Build 108 (1.4.2): Adds a Welcome splash screen on first launch (also available anytime under Settings > General > Welcome Screen) with an explicit On / Off choice for anonymous usage statistics via TelemetryDeck, synced with Settings > General > Privacy. Anonymous counts only (gestures used, app and macOS version, language); never IP address, name, email, license key, or typed text. No data is sent until you confirm, and Off sends nothing. Free taps, the 14-day Pro trial, and all gestures are unchanged.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/wskncode/magicaltouch-releases/main/updates/MagicalTouch-1.4.2-b108.dmg" length="3493034" type="application/octet-stream" sparkle:edSignature="B8ozAcI0yGzpxFXKEVTnxuocug+zaO8XO9jgEpo1oGeCG2KqjbbzHMEtovzH/CwfFQcco3fhB6GvIuiyOlPeDw=="/>
+        </item>
+        <item>
+            <title>1.4.2</title>
             <pubDate>Sat, 05 Dec 2026 14:26:12 +0700</pubDate>
             <sparkle:version>107</sparkle:version>
             <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
