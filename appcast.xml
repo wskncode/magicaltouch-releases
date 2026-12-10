@@ -4,6 +4,16 @@
         <title>MagicalTouch</title>
         <item>
             <title>1.4.2</title>
+            <pubDate>Fri, 11 Dec 2026 05:22:04 +0700</pubDate>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[Build 109 (1.4.2): The LAUNCH offer (Pro $4.99 with code LAUNCH, regular $10) now runs until Jan 31, 2027 at 23:59 WIB. No change to how any gesture works. The free plan and the 14-day Pro trial are unchanged.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/wskncode/magicaltouch-releases/main/updates/MagicalTouch-1.4.2-b109.dmg" length="3493025" type="application/octet-stream" sparkle:edSignature="usmniIOPhlwO83dZkw+aLqHcRd8ZsF6h0UtJ+dHHhyUl4GfLHuFXWfEiTUDZgTpos4jnBB62nVyzbFRKruUCBA=="/>
+        </item>
+        <item>
+            <title>1.4.2</title>
             <pubDate>Sun, 06 Dec 2026 21:07:55 +0700</pubDate>
             <sparkle:version>108</sparkle:version>
             <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
