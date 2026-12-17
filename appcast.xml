@@ -4,6 +4,16 @@
         <title>MagicalTouch</title>
         <item>
             <title>1.4.2</title>
+            <pubDate>Fri, 18 Dec 2026 05:18:45 +0700</pubDate>
+            <sparkle:version>111</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[Build 111 (1.4.2): Places Buy Magical Touch Pro ($3.00 YEAREND) above the license key field in Settings > License for unlicensed users, adds an Applications folder shortcut inside the DMG, and cleans up welcome text. Free taps, 14-day Pro trial, and gestures are unchanged.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/wskncode/magicaltouch-releases/main/updates/MagicalTouch-1.4.2-b111.dmg" length="3496470" type="application/octet-stream" sparkle:edSignature="Jbea/4rsm0YXTn870rdVCAAVaakVRRCQ0AvBoih6wcrRT9ewz2DgxztdH2hGBEoZAfVKWUJH0YMU03gepCdUBA=="/>
+        </item>
+        <item>
+            <title>1.4.2</title>
             <pubDate>Tue, 15 Dec 2026 21:59:29 +0700</pubDate>
             <sparkle:version>110</sparkle:version>
             <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
