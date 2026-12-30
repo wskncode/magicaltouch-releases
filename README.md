@@ -4,8 +4,8 @@ Silent tap-to-click, 2-finger right-click, 3-finger middle-click, 3-finger drag,
 
 ## Download & Year-End Pro Offer ($3.00, 70% Off)
 
-- **Download Free DMG (v1.4.3, Build 115):** [MagicalTouch-1.4.3-b115.dmg](https://github.com/wskncode/magicaltouch-releases/releases/download/v1.4.3-b115/MagicalTouch-1.4.3-b115.dmg) (`3,400,815` bytes)
-  - SHA-256: `48acc2f4bb1ecf4bdd50610fc8b81a7f017ffc42fb19be5f421605384d6a26a2`
+- **Download Free DMG (v1.4.3, Build 116):** [MagicalTouch-1.4.3-b116.dmg](https://github.com/wskncode/magicaltouch-releases/releases/download/v1.4.3-b116/MagicalTouch-1.4.3-b116.dmg) (`3,405,351` bytes)
+  - SHA-256: `ee641135fa40ae2799e0fa1f67e64f244d6b67f4a722be75b5b28c4e470eeee8`
 - **Official Website & Video Tour:** [wskncode.github.io/magicaltouch](https://wskncode.github.io/magicaltouch/?utm_source=github&utm_medium=readme&utm_campaign=yearend)
 - **Year-End Pro Upgrade ($3.00 with code `YEAREND`):** [Get Pro for $3.00 on Gumroad](https://wskncode.gumroad.com/l/magicaltouch/YEAREND?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=yearend) (70% off `$10` regular price through **Dec 31, 2026 PST**, one-time purchase, no subscription, 14-day money-back guarantee)
 
@@ -38,7 +38,7 @@ Because Magical Touch is distributed directly outside the Mac App Store, macOS a
 - Compare downloaded DMGs with:
 
 ```bash
-shasum -a 256 ~/Downloads/MagicalTouch-1.4.3-b115.dmg
+shasum -a 256 ~/Downloads/MagicalTouch-1.4.3-b116.dmg
 ```
 
 ## Support & More wskncode Mac Apps
