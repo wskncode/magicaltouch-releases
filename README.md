@@ -2,12 +2,12 @@
 
 Silent tap-to-click, 2-finger right-click, 3-finger middle-click, 3-finger drag, and window swipes for Apple Magic Mouse (`macOS 12+`, Apple Silicon).
 
-## Download & Year-End Pro Offer ($3.00, 70% Off)
+## Download & Pro Offer
 
 - **Download Free DMG (v1.4.3, Build 116):** [MagicalTouch-1.4.3-b116.dmg](https://github.com/wskncode/magicaltouch-releases/releases/download/v1.4.3-b116/MagicalTouch-1.4.3-b116.dmg) (`3,405,351` bytes)
   - SHA-256: `ee641135fa40ae2799e0fa1f67e64f244d6b67f4a722be75b5b28c4e470eeee8`
 - **Official Website & Video Tour:** [wskncode.github.io/magicaltouch](https://wskncode.github.io/magicaltouch/?utm_source=github&utm_medium=readme&utm_campaign=yearend)
-- **Year-End Pro Upgrade ($3.00 with code `YEAREND`):** [Get Pro for $3.00 on Gumroad](https://wskncode.gumroad.com/l/magicaltouch/YEAREND?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=yearend) (70% off `$10` regular price through **Dec 31, 2026 PST**, one-time purchase, no subscription, 14-day money-back guarantee)
+- **Pro Upgrade ($4.99 with code `LAUNCH`):** [Get Pro for $4.99 on Gumroad](https://wskncode.gumroad.com/l/magicaltouch/LAUNCH?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=yearend) (50% off `$10` regular price through **Jan 31, 2027**, one-time purchase, no subscription, 14-day money-back guarantee)
 
 ## Free Forever vs. Pro (14-Day Full Trial)
 
@@ -16,7 +16,7 @@ Silent tap-to-click, 2-finger right-click, 3-finger middle-click, 3-finger drag,
   - 2-finger tap for right-click
   - 3-finger tap for middle-click
   - Sensitivity and timing sliders, adjustable active surface boundaries, menu bar and login toggles
-- **Pro (14-day full free trial built in, then `$3.00` with `YEAREND` through Dec 31, 2026 PST):**
+- **Pro (14-day full free trial built in, then `$4.99` with `LAUNCH` through Jan 31, 2027):**
   - 3-finger drag (trackpad-style dragging and text selection)
   - CAD / 3D orbit via middle-drag (Blender)
   - 3-finger window swipes (up/down) with 8 actions + modifier-key secondary actions
@@ -44,5 +44,5 @@ shasum -a 256 ~/Downloads/MagicalTouch-1.4.3-b116.dmg
 ## Support & More wskncode Mac Apps
 
 - **Support / 14-day refund requests:** `wskncode@gmail.com`
-- **RuleKeys (any key -> Mac shortcuts, `$3.00 YEAREND` through Dec 31, 2026 PST):** [wskncode.github.io/rulekeys](https://wskncode.github.io/rulekeys/?utm_source=github&utm_medium=readme&utm_campaign=yearend)
+- **RuleKeys (any key -> Mac shortcuts, `$3.99 RKLAUNCH`):** [wskncode.github.io/rulekeys](https://wskncode.github.io/rulekeys/?utm_source=github&utm_medium=readme&utm_campaign=yearend)
 - **All wskncode Apps:** [wskncode.github.io/magicaltouch/apps](https://wskncode.github.io/magicaltouch/apps/?utm_source=github&utm_medium=readme&utm_campaign=yearend)
